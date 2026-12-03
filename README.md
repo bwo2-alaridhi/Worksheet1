@@ -1,8 +1,5 @@
 # Worksheet 1 - Assembler
 
-Name:  
-Student ID: 
-
 This worksheet was about writing small programs in NASM assembler and calling them from C. All the code is in the `src` folder and everything is built with the Makefile in the main folder.
 
 ## Repository layout
